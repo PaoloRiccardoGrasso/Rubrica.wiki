@@ -1,0 +1,3 @@
+Welcome to the Rubrica Documentation!
+
+Coming Soon...
